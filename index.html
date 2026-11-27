@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | FAQ accordion</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  
+</head>
+<body>
+
+  <div>
+  <h1> <img src="./assets/images/icon-star.svg" alt=""> FAQs</h1>
+  <section class="line">
+  <p class="spacing" onclick="toggleFAQ('ans1','icon1')"><span>What is Frontend Mentor, and how will it help me?</span><span><img id="icon1" src="./assets/images/icon-plus.svg" alt=""></span></p>
+  <p id="ans1" class="changeColor">Frontend Mentor offers realistic coding challenges to help developers improve their 
+  frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for 
+  all levels and ideal for portfolio building.</p>
+</section>
+  <section class="line">
+  <p class="spacing" onclick="toggleFAQ('ans2','icon2')"><span>Is Frontend Mentor free?</span><span><img id="icon2" src="./assets/images/icon-plus.svg" alt=""></span></p>
+  <p id="ans2" class="changeColor"> Yes, Frontend Mentor offers both free and premium coding challenges, with the free 
+  option providing access to a range of projects suitable for all skill levels.</p>
+</section>
+  <section class="line">
+  <p class="spacing" onclick="toggleFAQ('ans3','icon3')"><span>Can I use Frontend Mentor projects in my portfolio?</span><span><img id="icon3" src="./assets/images/icon-plus.svg" alt=""></span></p>
+  <p id="ans3" class="changeColor"> Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an excellent
+  way to showcase your skills to potential employers!</p>
+  </section>
+  
+  <p class="spacing" onclick="toggleFAQ('ans4','icon4')"><span>How can I get help if I'm stuck on a challenge?</span><span><img id="icon4" src="./assets/images/icon-plus.svg" alt=""></span></p>
+  <p id="ans4" class="changeColor">Frontend Mentor offers realistic coding challenges to help developers improve their 
+  frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for 
+  all levels and ideal for portfolio building.</p>
+  </div>
+  
+  <script>
+    function toggleFAQ(answerId, iconId){
+      var answer = document.getElementById(answerId);
+      var icon = document.getElementById(iconId);
+      if(answer.style.display === "none"){
+        answer.style.display = "block";
+        icon.src = "./assets/images/icon-minus.svg";
+      }else{
+        answer.style.display = "none";
+        icon.src = "./assets/images/icon-plus.svg";
+      }
+    }
+  </script>
+</body>
+</html>
